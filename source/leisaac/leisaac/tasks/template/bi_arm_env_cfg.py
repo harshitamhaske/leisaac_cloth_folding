@@ -33,7 +33,7 @@ class BiArmTaskSceneCfg(InteractiveSceneCfg):
     right_arm: ArticulationCfg = SO101_FOLLOWER_CFG.replace(prim_path="{ENV_REGEX_NS}/Right_Robot")
 
     left_wrist: TiledCameraCfg = TiledCameraCfg(
-        prim_path="{ENV_REGEX_NS}/Left_Robot/gripper/left_wrist_camera",
+        prim_path="{ENV_REGEX_NS}/Left_Robot/gripper/wrist_camera",
         offset=TiledCameraCfg.OffsetCfg(pos=(-0.001, 0.1, -0.04), rot=(-0.404379, -0.912179, -0.0451242, 0.0486914), convention="ros"),  # wxyz
         data_types=["rgb"],
         spawn=sim_utils.PinholeCameraCfg(
@@ -49,7 +49,7 @@ class BiArmTaskSceneCfg(InteractiveSceneCfg):
     )
 
     right_wrist: TiledCameraCfg = TiledCameraCfg(
-        prim_path="{ENV_REGEX_NS}/Right_Robot/gripper/right_wrist_camera",
+        prim_path="{ENV_REGEX_NS}/Right_Robot/gripper/wrist_camera",
         offset=TiledCameraCfg.OffsetCfg(pos=(-0.001, 0.1, -0.04), rot=(-0.404379, -0.912179, -0.0451242, 0.0486914), convention="ros"),  # wxyz
         data_types=["rgb"],
         spawn=sim_utils.PinholeCameraCfg(

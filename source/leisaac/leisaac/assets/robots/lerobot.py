@@ -24,7 +24,7 @@ SO101_FOLLOWER_CFG = ArticulationCfg(
         ),
     ),
     init_state=ArticulationCfg.InitialStateCfg(
-        pos=(2.2, -0.61, 0.89),
+        pos=(1.2, -0.61, 0.89),
         rot=(0.0, 0.0, 0.0, 1.0),
         joint_pos={
             "shoulder_pan": 0.0,
